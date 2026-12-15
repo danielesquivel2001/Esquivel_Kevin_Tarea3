@@ -2,7 +2,7 @@
 import json
 import os
 from http.server import BaseHTTPRequestHandler, HTTPServer
-APP_VERSION = "1.0"
+APP_VERSION = "2.0"
 
 def estado_por_tiempo(milisegundos):
     """Decide si el tiempo de respuesta es aceptable para este ejemplo."""
@@ -13,7 +13,7 @@ def estado_por_tiempo(milisegundos):
 
 class Manejador(BaseHTTPRequestHandler):
     def do_GET(self):
-        if self.path not in ("/", "/salud"):
+        if self.path != "/salud":
             self.send_error(404, "Ruta no encontrada")
             return
         respuesta = {
