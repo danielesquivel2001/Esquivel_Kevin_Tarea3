@@ -3,7 +3,7 @@ import json
 import os
 
 APP_NAME = "portal-pedidos"
-APP_VERSION = os.getenv("APP_VERSION", "2.0").strip() or "2.0"
+APP_VERSION = os.getenv("APP_VERSION", "1.0").strip() or "1.0"
 DEFAULT_LIMITS = {
     "1.0": 10,
     "2.0": 20,
